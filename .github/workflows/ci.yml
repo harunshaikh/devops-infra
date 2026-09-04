@@ -1,0 +1,21 @@
+name: multi-jobs-workflows
+
+on:
+  push:  
+
+jobs:
+
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Building"
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Testing"
+
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Security scanning"
